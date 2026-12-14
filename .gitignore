@@ -68,3 +68,6 @@ debug-*/
 *.xlsx
 test-*.mjs
 full-extraction*
+
+# Local scan output (may contain customer document paths)
+content_scan_output.json
